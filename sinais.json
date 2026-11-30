@@ -39236,8 +39236,8 @@
   "exp_t": "2026-11-30 14:00",
   "dir": "CALL",
   "preco_sinal": 1.0893245935440063,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 1.089680790901184,
+  "resultado": "INCERTO",
   "enviado": false
  },
  {
@@ -39247,8 +39247,8 @@
   "exp_t": "2026-11-30 14:00",
   "dir": "CALL",
   "preco_sinal": 1.3037300109863281,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 1.3039339780807495,
+  "resultado": "PERDEU",
   "enviado": false
  },
  {
@@ -39258,8 +39258,8 @@
   "exp_t": "2026-11-30 14:00",
   "dir": "CALL",
   "preco_sinal": 0.6603711247444153,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 0.6607638597488403,
+  "resultado": "INCERTO",
   "enviado": false
  }
 ]
