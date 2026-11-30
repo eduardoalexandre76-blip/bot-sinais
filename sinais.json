@@ -38400,8 +38400,8 @@
   "exp_t": "2026-11-30 03:50",
   "dir": "PUT",
   "preco_sinal": 159.5449981689453,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 159.53399658203125,
+  "resultado": "GANHOU",
   "enviado": false
  }
 ]
