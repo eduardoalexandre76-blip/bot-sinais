@@ -38180,8 +38180,8 @@
   "exp_t": "2026-11-30 01:00",
   "dir": "CALL",
   "preco_sinal": 1.0927767753601074,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 1.0927767753601074,
+  "resultado": "INCERTO",
   "enviado": false
  },
  {
@@ -38191,6 +38191,17 @@
   "exp_t": "2026-11-30 01:00",
   "dir": "CALL",
   "preco_sinal": 1.3085066080093384,
+  "entrada": 1.3083524703979492,
+  "resultado": "GANHOU",
+  "enviado": false
+ },
+ {
+  "par": "EURUSD=X",
+  "vela": "2026-11-30 01:00",
+  "entrada_t": "2026-11-30 01:05",
+  "exp_t": "2026-11-30 01:10",
+  "dir": "CALL",
+  "preco_sinal": 1.0927767753601074,
   "entrada": null,
   "resultado": null,
   "enviado": false
