@@ -39071,8 +39071,8 @@
   "exp_t": "2026-11-30 12:10",
   "dir": "CALL",
   "preco_sinal": 159.6199951171875,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 159.63400268554688,
+  "resultado": "INCERTO",
   "enviado": false
  },
  {
@@ -39082,6 +39082,17 @@
   "exp_t": "2026-11-30 12:10",
   "dir": "CALL",
   "preco_sinal": 0.6610259413719177,
+  "entrada": 0.6608075499534607,
+  "resultado": "INCERTO",
+  "enviado": false
+ },
+ {
+  "par": "AUDUSD=X",
+  "vela": "2026-11-30 12:10",
+  "entrada_t": "2026-11-30 12:15",
+  "exp_t": "2026-11-30 12:20",
+  "dir": "CALL",
+  "preco_sinal": 0.6607638597488403,
   "entrada": null,
   "resultado": null,
   "enviado": false
