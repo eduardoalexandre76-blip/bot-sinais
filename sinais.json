@@ -39676,8 +39676,8 @@
   "exp_t": "2026-11-30 20:00",
   "dir": "CALL",
   "preco_sinal": 159.46400451660156,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 159.4720001220703,
+  "resultado": "GANHOU",
   "enviado": false
  }
 ]
