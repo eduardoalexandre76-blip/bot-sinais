@@ -40314,8 +40314,8 @@
   "exp_t": "2026-12-01 05:10",
   "dir": "CALL",
   "preco_sinal": 1.0893245935440063,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 1.0893245935440063,
+  "resultado": "GANHOU",
   "enviado": false
  },
  {
@@ -40325,8 +40325,8 @@
   "exp_t": "2026-12-01 05:10",
   "dir": "PUT",
   "preco_sinal": 159.7169952392578,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 159.718994140625,
+  "resultado": "INCERTO",
   "enviado": false
  },
  {
@@ -40336,6 +40336,17 @@
   "exp_t": "2026-12-01 05:10",
   "dir": "PUT",
   "preco_sinal": 0.6642311811447144,
+  "entrada": 0.6640546917915344,
+  "resultado": "GANHOU",
+  "enviado": false
+ },
+ {
+  "par": "USDJPY=X",
+  "vela": "2026-12-01 05:10",
+  "entrada_t": "2026-12-01 05:15",
+  "exp_t": "2026-12-01 05:20",
+  "dir": "PUT",
+  "preco_sinal": 159.7220001220703,
   "entrada": null,
   "resultado": null,
   "enviado": false
