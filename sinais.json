@@ -41546,6 +41546,17 @@
   "exp_t": "2026-12-01 21:10",
   "dir": "CALL",
   "preco_sinal": 0.6628662347793579,
+  "entrada": 0.6628223061561584,
+  "resultado": "PERDEU",
+  "enviado": false
+ },
+ {
+  "par": "AUDUSD=X",
+  "vela": "2026-12-01 21:10",
+  "entrada_t": "2026-12-01 21:15",
+  "exp_t": "2026-12-01 21:20",
+  "dir": "CALL",
+  "preco_sinal": 0.6625587940216064,
   "entrada": null,
   "resultado": null,
   "enviado": false
