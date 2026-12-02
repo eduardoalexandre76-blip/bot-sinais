@@ -42198,5 +42198,27 @@
   "entrada": 0.6628662347793579,
   "resultado": "GANHOU",
   "enviado": false
+ },
+ {
+  "par": "USDJPY=X",
+  "vela": "2026-12-02 08:10",
+  "entrada_t": "2026-12-02 08:15",
+  "exp_t": "2026-12-02 08:20",
+  "dir": "PUT",
+  "preco_sinal": 160.94000244140625,
+  "entrada": null,
+  "resultado": null,
+  "enviado": false
+ },
+ {
+  "par": "USDCAD=X",
+  "vela": "2026-12-02 08:10",
+  "entrada_t": "2026-12-02 08:15",
+  "exp_t": "2026-12-02 08:20",
+  "dir": "PUT",
+  "preco_sinal": 1.4264999628067017,
+  "entrada": null,
+  "resultado": null,
+  "enviado": false
  }
 ]
