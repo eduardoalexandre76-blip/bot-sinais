@@ -42701,8 +42701,8 @@
   "exp_t": "2026-12-02 15:00",
   "dir": "CALL",
   "preco_sinal": 160.8179931640625,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 160.95700073242188,
+  "resultado": "INCERTO",
   "enviado": false
  },
  {
@@ -42712,8 +42712,8 @@
   "exp_t": "2026-12-02 15:00",
   "dir": "PUT",
   "preco_sinal": 0.6644960045814514,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 0.6651147603988647,
+  "resultado": "INCERTO",
   "enviado": false
  },
  {
@@ -42723,6 +42723,39 @@
   "exp_t": "2026-12-02 15:00",
   "dir": "CALL",
   "preco_sinal": 1.4229899644851685,
+  "entrada": 1.422719955444336,
+  "resultado": "PERDEU",
+  "enviado": false
+ },
+ {
+  "par": "GBPUSD=X",
+  "vela": "2026-12-02 15:00",
+  "entrada_t": "2026-12-02 15:05",
+  "exp_t": "2026-12-02 15:10",
+  "dir": "PUT",
+  "preco_sinal": 1.302677035331726,
+  "entrada": null,
+  "resultado": null,
+  "enviado": false
+ },
+ {
+  "par": "AUDUSD=X",
+  "vela": "2026-12-02 15:00",
+  "entrada_t": "2026-12-02 15:05",
+  "exp_t": "2026-12-02 15:10",
+  "dir": "PUT",
+  "preco_sinal": 0.6650704741477966,
+  "entrada": null,
+  "resultado": null,
+  "enviado": false
+ },
+ {
+  "par": "USDCAD=X",
+  "vela": "2026-12-02 15:00",
+  "entrada_t": "2026-12-02 15:05",
+  "exp_t": "2026-12-02 15:10",
+  "dir": "CALL",
+  "preco_sinal": 1.4223300218582153,
   "entrada": null,
   "resultado": null,
   "enviado": false
