@@ -41865,6 +41865,17 @@
   "exp_t": "2026-12-02 03:40",
   "dir": "CALL",
   "preco_sinal": 1.0854227542877197,
+  "entrada": 1.0855406522750854,
+  "resultado": "GANHOU",
+  "enviado": false
+ },
+ {
+  "par": "USDJPY=X",
+  "vela": "2026-12-02 03:40",
+  "entrada_t": "2026-12-02 03:45",
+  "exp_t": "2026-12-02 03:50",
+  "dir": "CALL",
+  "preco_sinal": 160.66900634765625,
   "entrada": null,
   "resultado": null,
   "enviado": false
