@@ -41810,6 +41810,17 @@
   "exp_t": "2026-12-02 01:20",
   "dir": "CALL",
   "preco_sinal": 1.0857763290405273,
+  "entrada": 1.0857763290405273,
+  "resultado": "INCERTO",
+  "enviado": false
+ },
+ {
+  "par": "EURUSD=X",
+  "vela": "2026-12-02 01:20",
+  "entrada_t": "2026-12-02 01:25",
+  "exp_t": "2026-12-02 01:30",
+  "dir": "CALL",
+  "preco_sinal": 1.0857763290405273,
   "entrada": null,
   "resultado": null,
   "enviado": false
