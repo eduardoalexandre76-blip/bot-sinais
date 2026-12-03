@@ -44384,6 +44384,28 @@
   "exp_t": "2026-12-03 15:50",
   "dir": "PUT",
   "preco_sinal": 1.08236825466156,
+  "entrada": 1.0822510719299316,
+  "resultado": "PERDEU",
+  "enviado": false
+ },
+ {
+  "par": "EURUSD=X",
+  "vela": "2026-12-03 15:50",
+  "entrada_t": "2026-12-03 15:55",
+  "exp_t": "2026-12-03 16:00",
+  "dir": "PUT",
+  "preco_sinal": 1.0829542875289917,
+  "entrada": null,
+  "resultado": null,
+  "enviado": false
+ },
+ {
+  "par": "AUDUSD=X",
+  "vela": "2026-12-03 15:50",
+  "entrada_t": "2026-12-03 15:55",
+  "exp_t": "2026-12-03 16:00",
+  "dir": "PUT",
+  "preco_sinal": 0.6628223061561584,
   "entrada": null,
   "resultado": null,
   "enviado": false
