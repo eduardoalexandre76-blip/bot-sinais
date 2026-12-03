@@ -44153,6 +44153,28 @@
   "exp_t": "2026-12-03 12:20",
   "dir": "CALL",
   "preco_sinal": 160.3489990234375,
+  "entrada": 160.33999633789062,
+  "resultado": "GANHOU",
+  "enviado": false
+ },
+ {
+  "par": "EURUSD=X",
+  "vela": "2026-12-03 12:20",
+  "entrada_t": "2026-12-03 12:25",
+  "exp_t": "2026-12-03 12:30",
+  "dir": "CALL",
+  "preco_sinal": 1.0830715894699097,
+  "entrada": null,
+  "resultado": null,
+  "enviado": false
+ },
+ {
+  "par": "AUDUSD=X",
+  "vela": "2026-12-03 12:20",
+  "entrada_t": "2026-12-03 12:25",
+  "exp_t": "2026-12-03 12:30",
+  "dir": "CALL",
+  "preco_sinal": 0.6612444519996643,
   "entrada": null,
   "resultado": null,
   "enviado": false
