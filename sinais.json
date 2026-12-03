@@ -44626,6 +44626,17 @@
   "exp_t": "2026-12-03 20:20",
   "dir": "PUT",
   "preco_sinal": 1.426859974861145,
+  "entrada": 1.426859974861145,
+  "resultado": "INCERTO",
+  "enviado": false
+ },
+ {
+  "par": "USDCAD=X",
+  "vela": "2026-12-03 20:20",
+  "entrada_t": "2026-12-03 20:25",
+  "exp_t": "2026-12-03 20:30",
+  "dir": "PUT",
+  "preco_sinal": 1.426800012588501,
   "entrada": null,
   "resultado": null,
   "enviado": false
