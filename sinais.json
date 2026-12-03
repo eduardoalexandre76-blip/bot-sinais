@@ -44538,8 +44538,8 @@
   "exp_t": "2026-12-03 18:10",
   "dir": "CALL",
   "preco_sinal": 1.0814317464828491,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 1.081548810005188,
+  "resultado": "GANHOU",
   "enviado": false
  }
 ]
