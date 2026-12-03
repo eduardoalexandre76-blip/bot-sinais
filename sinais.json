@@ -44318,8 +44318,8 @@
   "exp_t": "2026-12-03 15:10",
   "dir": "PUT",
   "preco_sinal": 0.6620762348175049,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 0.6620324850082397,
+  "resultado": "GANHOU",
   "enviado": false
  }
 ]
