@@ -44296,8 +44296,8 @@
   "exp_t": "2026-12-03 14:50",
   "dir": "PUT",
   "preco_sinal": 160.67799377441406,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 160.593994140625,
+  "resultado": "GANHOU",
   "enviado": false
  },
  {
@@ -44307,8 +44307,8 @@
   "exp_t": "2026-12-03 14:50",
   "dir": "PUT",
   "preco_sinal": 0.6622077822685242,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 0.6618571877479553,
+  "resultado": "INCERTO",
   "enviado": false
  }
 ]
