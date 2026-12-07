@@ -47632,5 +47632,16 @@
   "entrada": 1.0876659154891968,
   "resultado": "GANHOU",
   "enviado": false
+ },
+ {
+  "par": "AUDUSD=X",
+  "vela": "2026-12-07 23:00",
+  "entrada_t": "2026-12-07 23:05",
+  "exp_t": "2026-12-07 23:10",
+  "dir": "CALL",
+  "preco_sinal": 0.6581978797912598,
+  "entrada": null,
+  "resultado": null,
+  "enviado": false
  }
 ]
