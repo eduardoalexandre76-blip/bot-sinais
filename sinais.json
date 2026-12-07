@@ -47431,6 +47431,28 @@
   "exp_t": "2026-12-07 18:40",
   "dir": "PUT",
   "preco_sinal": 1.0876659154891968,
+  "entrada": 1.0877841711044312,
+  "resultado": "PERDEU",
+  "enviado": false
+ },
+ {
+  "par": "EURUSD=X",
+  "vela": "2026-12-07 18:40",
+  "entrada_t": "2026-12-07 18:45",
+  "exp_t": "2026-12-07 18:50",
+  "dir": "PUT",
+  "preco_sinal": 1.087902545928955,
+  "entrada": null,
+  "resultado": null,
+  "enviado": false
+ },
+ {
+  "par": "GBPUSD=X",
+  "vela": "2026-12-07 18:40",
+  "entrada_t": "2026-12-07 18:45",
+  "exp_t": "2026-12-07 18:50",
+  "dir": "PUT",
+  "preco_sinal": 1.300576090812683,
   "entrada": null,
   "resultado": null,
   "enviado": false
