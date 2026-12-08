@@ -49004,6 +49004,28 @@
   "exp_t": "2026-12-08 16:20",
   "dir": "CALL",
   "preco_sinal": 1.4251899719238281,
+  "entrada": 1.4248900413513184,
+  "resultado": "PERDEU",
+  "enviado": false
+ },
+ {
+  "par": "EURUSD=X",
+  "vela": "2026-12-08 16:20",
+  "entrada_t": "2026-12-08 16:25",
+  "exp_t": "2026-12-08 16:30",
+  "dir": "PUT",
+  "preco_sinal": 1.0874292850494385,
+  "entrada": null,
+  "resultado": null,
+  "enviado": false
+ },
+ {
+  "par": "USDCAD=X",
+  "vela": "2026-12-08 16:20",
+  "entrada_t": "2026-12-08 16:25",
+  "exp_t": "2026-12-08 16:30",
+  "dir": "CALL",
+  "preco_sinal": 1.4247100353240967,
   "entrada": null,
   "resultado": null,
   "enviado": false
