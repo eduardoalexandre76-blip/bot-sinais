@@ -49147,8 +49147,8 @@
   "exp_t": "2026-12-08 19:40",
   "dir": "PUT",
   "preco_sinal": 1.3015918731689453,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 1.301337718963623,
+  "resultado": "INCERTO",
   "enviado": false
  }
 ]
