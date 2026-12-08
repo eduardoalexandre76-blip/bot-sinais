@@ -48732,5 +48732,16 @@
   "entrada": 0.6577649116516113,
   "resultado": "INCERTO",
   "enviado": false
+ },
+ {
+  "par": "EURUSD=X",
+  "vela": "2026-12-08 13:40",
+  "entrada_t": "2026-12-08 13:45",
+  "exp_t": "2026-12-08 13:50",
+  "dir": "PUT",
+  "preco_sinal": 1.0851871967315674,
+  "entrada": null,
+  "resultado": null,
+  "enviado": false
  }
 ]
