@@ -48003,8 +48003,8 @@
   "exp_t": "2026-12-08 06:00",
   "dir": "PUT",
   "preco_sinal": 160.58099365234375,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 160.59500122070312,
+  "resultado": "PERDEU",
   "enviado": false
  },
  {
@@ -48014,8 +48014,8 @@
   "exp_t": "2026-12-08 06:00",
   "dir": "PUT",
   "preco_sinal": 0.6575053930282593,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 0.6576351523399353,
+  "resultado": "GANHOU",
   "enviado": false
  },
  {
@@ -48025,6 +48025,28 @@
   "exp_t": "2026-12-08 06:00",
   "dir": "CALL",
   "preco_sinal": 1.4262100458145142,
+  "entrada": 1.4257999658584595,
+  "resultado": "GANHOU",
+  "enviado": false
+ },
+ {
+  "par": "USDJPY=X",
+  "vela": "2026-12-08 06:00",
+  "entrada_t": "2026-12-08 06:05",
+  "exp_t": "2026-12-08 06:10",
+  "dir": "PUT",
+  "preco_sinal": 160.61700439453125,
+  "entrada": null,
+  "resultado": null,
+  "enviado": false
+ },
+ {
+  "par": "USDCAD=X",
+  "vela": "2026-12-08 06:00",
+  "entrada_t": "2026-12-08 06:05",
+  "exp_t": "2026-12-08 06:10",
+  "dir": "CALL",
+  "preco_sinal": 1.4260900020599365,
   "entrada": null,
   "resultado": null,
   "enviado": false
