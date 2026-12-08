@@ -48223,8 +48223,8 @@
   "exp_t": "2026-12-08 08:20",
   "dir": "CALL",
   "preco_sinal": 1.0864840745925903,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 1.08672034740448,
+  "resultado": "GANHOU",
   "enviado": false
  },
  {
@@ -48234,6 +48234,17 @@
   "exp_t": "2026-12-08 08:20",
   "dir": "CALL",
   "preco_sinal": 1.424530029296875,
+  "entrada": 1.424340009689331,
+  "resultado": "PERDEU",
+  "enviado": false
+ },
+ {
+  "par": "USDCAD=X",
+  "vela": "2026-12-08 08:20",
+  "entrada_t": "2026-12-08 08:25",
+  "exp_t": "2026-12-08 08:30",
+  "dir": "CALL",
+  "preco_sinal": 1.4241299629211426,
   "entrada": null,
   "resultado": null,
   "enviado": false
