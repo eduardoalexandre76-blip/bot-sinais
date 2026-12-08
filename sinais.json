@@ -49216,5 +49216,27 @@
   "entrada": 0.6585012674331665,
   "resultado": "INCERTO",
   "enviado": false
+ },
+ {
+  "par": "EURUSD=X",
+  "vela": "2026-12-08 21:20",
+  "entrada_t": "2026-12-08 21:25",
+  "exp_t": "2026-12-08 21:30",
+  "dir": "CALL",
+  "preco_sinal": 1.0866022109985352,
+  "entrada": null,
+  "resultado": null,
+  "enviado": false
+ },
+ {
+  "par": "USDCAD=X",
+  "vela": "2026-12-08 21:20",
+  "entrada_t": "2026-12-08 21:25",
+  "exp_t": "2026-12-08 21:30",
+  "dir": "PUT",
+  "preco_sinal": 1.4250999689102173,
+  "entrada": null,
+  "resultado": null,
+  "enviado": false
  }
 ]
