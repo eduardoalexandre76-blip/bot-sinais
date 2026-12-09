@@ -50588,8 +50588,8 @@
   "exp_t": "2026-12-09 16:00",
   "dir": "CALL",
   "preco_sinal": 1.304648518562317,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 1.305091142654419,
+  "resultado": "INCERTO",
   "enviado": false
  }
 ]
