@@ -50855,5 +50855,16 @@
   "entrada": 0.6582845449447632,
   "resultado": "GANHOU",
   "enviado": false
+ },
+ {
+  "par": "AUDUSD=X",
+  "vela": "2026-12-10 03:00",
+  "entrada_t": "2026-12-10 03:05",
+  "exp_t": "2026-12-10 03:10",
+  "dir": "PUT",
+  "preco_sinal": 0.6592826843261719,
+  "entrada": null,
+  "resultado": null,
+  "enviado": false
  }
 ]
