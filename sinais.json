@@ -51435,8 +51435,8 @@
   "exp_t": "2026-12-10 10:30",
   "dir": "PUT",
   "preco_sinal": 1.0874292850494385,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 1.087311029434204,
+  "resultado": "GANHOU",
   "enviado": false
  },
  {
@@ -51446,8 +51446,8 @@
   "exp_t": "2026-12-10 10:30",
   "dir": "PUT",
   "preco_sinal": 1.3044272661209106,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 1.3043931722640991,
+  "resultado": "GANHOU",
   "enviado": false
  },
  {
@@ -51457,8 +51457,8 @@
   "exp_t": "2026-12-10 10:30",
   "dir": "PUT",
   "preco_sinal": 0.6589351296424866,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 0.6588483452796936,
+  "resultado": "GANHOU",
   "enviado": false
  }
 ]
