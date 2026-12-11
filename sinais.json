@@ -52579,8 +52579,8 @@
   "exp_t": "2026-12-11 02:20",
   "dir": "CALL",
   "preco_sinal": 0.648929238319397,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 0.6489713788032532,
+  "resultado": "GANHOU",
   "enviado": false
  },
  {
@@ -52590,8 +52590,8 @@
   "exp_t": "2026-12-11 02:20",
   "dir": "PUT",
   "preco_sinal": 1.4404100179672241,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 1.4404799938201904,
+  "resultado": "INCERTO",
   "enviado": false
  }
 ]
