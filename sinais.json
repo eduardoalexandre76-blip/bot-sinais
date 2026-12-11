@@ -52747,5 +52747,16 @@
   "entrada": 161.6750030517578,
   "resultado": "GANHOU",
   "enviado": false
+ },
+ {
+  "par": "EURUSD=X",
+  "vela": "2026-12-11 05:00",
+  "entrada_t": "2026-12-11 05:05",
+  "exp_t": "2026-12-11 05:10",
+  "dir": "PUT",
+  "preco_sinal": 1.07758629322052,
+  "entrada": null,
+  "resultado": null,
+  "enviado": false
  }
 ]
