@@ -53954,8 +53954,8 @@
   "exp_t": "2026-12-11 20:20",
   "dir": "CALL",
   "preco_sinal": 0.6523157358169556,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 0.6523157358169556,
+  "resultado": "INCERTO",
   "enviado": false
  }
 ]
