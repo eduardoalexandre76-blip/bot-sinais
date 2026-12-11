@@ -52450,5 +52450,16 @@
   "entrada": null,
   "resultado": null,
   "enviado": false
+ },
+ {
+  "par": "USDJPY=X",
+  "vela": "2026-12-11 00:00",
+  "entrada_t": "2026-12-11 00:05",
+  "exp_t": "2026-12-11 00:10",
+  "dir": "CALL",
+  "preco_sinal": 161.63099670410156,
+  "entrada": null,
+  "resultado": null,
+  "enviado": false
  }
 ]
