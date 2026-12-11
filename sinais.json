@@ -52593,5 +52593,27 @@
   "entrada": 1.4404799938201904,
   "resultado": "INCERTO",
   "enviado": false
+ },
+ {
+  "par": "GBPUSD=X",
+  "vela": "2026-12-11 02:40",
+  "entrada_t": "2026-12-11 02:45",
+  "exp_t": "2026-12-11 02:50",
+  "dir": "CALL",
+  "preco_sinal": 1.2906556129455566,
+  "entrada": null,
+  "resultado": null,
+  "enviado": false
+ },
+ {
+  "par": "AUDUSD=X",
+  "vela": "2026-12-11 02:40",
+  "entrada_t": "2026-12-11 02:45",
+  "exp_t": "2026-12-11 02:50",
+  "dir": "CALL",
+  "preco_sinal": 0.6486766934394836,
+  "entrada": null,
+  "resultado": null,
+  "enviado": false
  }
 ]
