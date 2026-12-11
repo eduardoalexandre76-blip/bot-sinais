@@ -54042,6 +54042,17 @@
   "exp_t": "2026-12-11 22:20",
   "dir": "PUT",
   "preco_sinal": 1.079097867012024,
+  "entrada": 1.079097867012024,
+  "resultado": "INCERTO",
+  "enviado": false
+ },
+ {
+  "par": "EURUSD=X",
+  "vela": "2026-12-11 22:20",
+  "entrada_t": "2026-12-11 22:25",
+  "exp_t": "2026-12-11 22:30",
+  "dir": "PUT",
+  "preco_sinal": 1.079097867012024,
   "entrada": null,
   "resultado": null,
   "enviado": false
