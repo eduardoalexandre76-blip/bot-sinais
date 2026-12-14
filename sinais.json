@@ -54163,8 +54163,8 @@
   "exp_t": "2026-12-14 02:00",
   "dir": "CALL",
   "preco_sinal": 1.0781670808792114,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 1.0781670808792114,
+  "resultado": "GANHOU",
   "enviado": false
  },
  {
@@ -54174,8 +54174,8 @@
   "exp_t": "2026-12-14 02:00",
   "dir": "CALL",
   "preco_sinal": 1.2909388542175293,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 1.2908722162246704,
+  "resultado": "INCERTO",
   "enviado": false
  },
  {
@@ -54185,8 +54185,8 @@
   "exp_t": "2026-12-14 02:00",
   "dir": "CALL",
   "preco_sinal": 0.6515082716941833,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 0.6514233946800232,
+  "resultado": "PERDEU",
   "enviado": false
  },
  {
@@ -54196,6 +54196,17 @@
   "exp_t": "2026-12-14 02:00",
   "dir": "PUT",
   "preco_sinal": 1.439020037651062,
+  "entrada": 1.4390900135040283,
+  "resultado": "GANHOU",
+  "enviado": false
+ },
+ {
+  "par": "AUDUSD=X",
+  "vela": "2026-12-14 02:00",
+  "entrada_t": "2026-12-14 02:05",
+  "exp_t": "2026-12-14 02:10",
+  "dir": "CALL",
+  "preco_sinal": 0.6512536406517029,
   "entrada": null,
   "resultado": null,
   "enviado": false
