@@ -54903,5 +54903,27 @@
   "entrada": 1.0758472681045532,
   "resultado": "GANHOU",
   "enviado": false
+ },
+ {
+  "par": "GBPUSD=X",
+  "vela": "2026-12-14 10:50",
+  "entrada_t": "2026-12-14 10:55",
+  "exp_t": "2026-12-14 11:00",
+  "dir": "PUT",
+  "preco_sinal": 1.2894407510757446,
+  "entrada": null,
+  "resultado": null,
+  "enviado": false
+ },
+ {
+  "par": "USDJPY=X",
+  "vela": "2026-12-14 10:50",
+  "entrada_t": "2026-12-14 10:55",
+  "exp_t": "2026-12-14 11:00",
+  "dir": "PUT",
+  "preco_sinal": 161.9409942626953,
+  "entrada": null,
+  "resultado": null,
+  "enviado": false
  }
 ]
