@@ -54801,6 +54801,17 @@
   "exp_t": "2026-12-14 08:50",
   "dir": "PUT",
   "preco_sinal": 161.7469940185547,
+  "entrada": 161.7830047607422,
+  "resultado": "PERDEU",
+  "enviado": false
+ },
+ {
+  "par": "USDJPY=X",
+  "vela": "2026-12-14 08:50",
+  "entrada_t": "2026-12-14 08:55",
+  "exp_t": "2026-12-14 09:00",
+  "dir": "PUT",
+  "preco_sinal": 161.7949981689453,
   "entrada": null,
   "resultado": null,
   "enviado": false
