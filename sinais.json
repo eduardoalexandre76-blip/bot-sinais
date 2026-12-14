@@ -54592,8 +54592,8 @@
   "exp_t": "2026-12-14 07:50",
   "dir": "PUT",
   "preco_sinal": 161.62600708007812,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 161.64500427246094,
+  "resultado": "INCERTO",
   "enviado": false
  },
  {
@@ -54603,6 +54603,50 @@
   "exp_t": "2026-12-14 07:50",
   "dir": "CALL",
   "preco_sinal": 0.6511264443397522,
+  "entrada": 0.6510840654373169,
+  "resultado": "INCERTO",
+  "enviado": false
+ },
+ {
+  "par": "EURUSD=X",
+  "vela": "2026-12-14 07:50",
+  "entrada_t": "2026-12-14 07:55",
+  "exp_t": "2026-12-14 08:00",
+  "dir": "CALL",
+  "preco_sinal": 1.07758629322052,
+  "entrada": null,
+  "resultado": null,
+  "enviado": false
+ },
+ {
+  "par": "GBPUSD=X",
+  "vela": "2026-12-14 07:50",
+  "entrada_t": "2026-12-14 07:55",
+  "exp_t": "2026-12-14 08:00",
+  "dir": "CALL",
+  "preco_sinal": 1.2896569967269897,
+  "entrada": null,
+  "resultado": null,
+  "enviado": false
+ },
+ {
+  "par": "USDJPY=X",
+  "vela": "2026-12-14 07:50",
+  "entrada_t": "2026-12-14 07:55",
+  "exp_t": "2026-12-14 08:00",
+  "dir": "PUT",
+  "preco_sinal": 161.65499877929688,
+  "entrada": null,
+  "resultado": null,
+  "enviado": false
+ },
+ {
+  "par": "AUDUSD=X",
+  "vela": "2026-12-14 07:50",
+  "entrada_t": "2026-12-14 07:55",
+  "exp_t": "2026-12-14 08:00",
+  "dir": "CALL",
+  "preco_sinal": 0.6509992480278015,
   "entrada": null,
   "resultado": null,
   "enviado": false
