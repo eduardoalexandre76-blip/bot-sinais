@@ -57045,8 +57045,8 @@
   "exp_t": "2026-12-15 19:20",
   "dir": "CALL",
   "preco_sinal": 1.2847195863723755,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 1.2849836349487305,
+  "resultado": "GANHOU",
   "enviado": false
  }
 ]
