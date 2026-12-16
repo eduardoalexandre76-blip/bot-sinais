@@ -58607,8 +58607,8 @@
   "exp_t": "2026-12-16 16:50",
   "dir": "CALL",
   "preco_sinal": 1.0676915645599365,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 1.0676915645599365,
+  "resultado": "GANHOU",
   "enviado": false
  }
 ]
