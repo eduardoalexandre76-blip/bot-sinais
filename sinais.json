@@ -59270,5 +59270,16 @@
   "entrada": 0.6405739784240723,
   "resultado": "GANHOU",
   "enviado": false
+ },
+ {
+  "par": "USDJPY=X",
+  "vela": "2026-12-17 04:50",
+  "entrada_t": "2026-12-17 04:55",
+  "exp_t": "2026-12-17 05:00",
+  "dir": "CALL",
+  "preco_sinal": 162.08700561523438,
+  "entrada": null,
+  "resultado": null,
+  "enviado": false
  }
 ]
