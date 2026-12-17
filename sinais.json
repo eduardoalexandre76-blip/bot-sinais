@@ -60106,5 +60106,16 @@
   "entrada": 0.6439149975776672,
   "resultado": "INCERTO",
   "enviado": false
+ },
+ {
+  "par": "AUDUSD=X",
+  "vela": "2026-12-17 18:30",
+  "entrada_t": "2026-12-17 18:35",
+  "exp_t": "2026-12-17 18:40",
+  "dir": "PUT",
+  "preco_sinal": 0.6444129347801208,
+  "entrada": null,
+  "resultado": null,
+  "enviado": false
  }
 ]
