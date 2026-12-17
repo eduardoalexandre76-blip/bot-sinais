@@ -60084,5 +60084,27 @@
   "entrada": 161.6280059814453,
   "resultado": "GANHOU",
   "enviado": false
+ },
+ {
+  "par": "EURUSD=X",
+  "vela": "2026-12-17 17:10",
+  "entrada_t": "2026-12-17 17:15",
+  "exp_t": "2026-12-17 17:20",
+  "dir": "PUT",
+  "preco_sinal": 1.0721560716629028,
+  "entrada": null,
+  "resultado": null,
+  "enviado": false
+ },
+ {
+  "par": "AUDUSD=X",
+  "vela": "2026-12-17 17:10",
+  "entrada_t": "2026-12-17 17:15",
+  "exp_t": "2026-12-17 17:20",
+  "dir": "PUT",
+  "preco_sinal": 0.6441223621368408,
+  "entrada": null,
+  "resultado": null,
+  "enviado": false
  }
 ]
