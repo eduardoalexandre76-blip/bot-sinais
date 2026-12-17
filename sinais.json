@@ -60117,5 +60117,16 @@
   "entrada": 0.6444544792175293,
   "resultado": "GANHOU",
   "enviado": false
+ },
+ {
+  "par": "GBPUSD=X",
+  "vela": "2026-12-17 19:10",
+  "entrada_t": "2026-12-17 19:15",
+  "exp_t": "2026-12-17 19:20",
+  "dir": "PUT",
+  "preco_sinal": 1.2778736352920532,
+  "entrada": null,
+  "resultado": null,
+  "enviado": false
  }
 ]
