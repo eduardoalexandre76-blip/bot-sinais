@@ -59663,8 +59663,8 @@
   "exp_t": "2026-12-17 10:00",
   "dir": "CALL",
   "preco_sinal": 161.93299865722656,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 161.95899963378906,
+  "resultado": "INCERTO",
   "enviado": false
  }
 ]
