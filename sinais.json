@@ -59300,8 +59300,8 @@
   "exp_t": "2026-12-17 05:40",
   "dir": "CALL",
   "preco_sinal": 1.0679197311401367,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 1.0680338144302368,
+  "resultado": "INCERTO",
   "enviado": false
  }
 ]
