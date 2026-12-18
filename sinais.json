@@ -61940,8 +61940,8 @@
   "exp_t": "2026-12-18 18:20",
   "dir": "CALL",
   "preco_sinal": 161.58799743652344,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 161.5800018310547,
+  "resultado": "GANHOU",
   "enviado": false
  }
 ]
