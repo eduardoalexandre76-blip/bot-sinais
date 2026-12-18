@@ -61327,5 +61327,16 @@
   "entrada": 0.6468304991722107,
   "resultado": "GANHOU",
   "enviado": false
+ },
+ {
+  "par": "USDJPY=X",
+  "vela": "2026-12-18 08:50",
+  "entrada_t": "2026-12-18 08:55",
+  "exp_t": "2026-12-18 09:00",
+  "dir": "PUT",
+  "preco_sinal": 161.3560028076172,
+  "entrada": null,
+  "resultado": null,
+  "enviado": false
  }
 ]
