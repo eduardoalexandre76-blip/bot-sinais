@@ -61533,8 +61533,8 @@
   "exp_t": "2026-12-18 12:50",
   "dir": "CALL",
   "preco_sinal": 1.4437600374221802,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 1.4433000087738037,
+  "resultado": "GANHOU",
   "enviado": false
  }
 ]
