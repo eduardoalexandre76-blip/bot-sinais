@@ -60686,8 +60686,8 @@
   "exp_t": "2026-12-18 01:30",
   "dir": "CALL",
   "preco_sinal": 1.442370057106018,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 1.4424799680709839,
+  "resultado": "PERDEU",
   "enviado": false
  }
 ]
