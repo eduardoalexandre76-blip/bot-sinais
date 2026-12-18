@@ -61742,6 +61742,17 @@
   "exp_t": "2026-12-18 15:25",
   "dir": "CALL",
   "preco_sinal": 1.4432599544525146,
+  "entrada": 1.4424699544906616,
+  "resultado": "GANHOU",
+  "enviado": false
+ },
+ {
+  "par": "USDCAD=X",
+  "vela": "2026-12-18 15:20",
+  "entrada_t": "2026-12-18 15:25",
+  "exp_t": "2026-12-18 15:30",
+  "dir": "CALL",
+  "preco_sinal": 1.4424699544906616,
   "entrada": null,
   "resultado": null,
   "enviado": false
