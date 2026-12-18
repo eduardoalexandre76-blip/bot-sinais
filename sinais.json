@@ -61885,8 +61885,8 @@
   "exp_t": "2026-12-18 17:00",
   "dir": "PUT",
   "preco_sinal": 1.0691757202148438,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 1.0694043636322021,
+  "resultado": "PERDEU",
   "enviado": false
  },
  {
@@ -61896,8 +61896,8 @@
   "exp_t": "2026-12-18 17:00",
   "dir": "PUT",
   "preco_sinal": 0.6476683616638184,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 0.6475845575332642,
+  "resultado": "INCERTO",
   "enviado": false
  },
  {
@@ -61907,6 +61907,17 @@
   "exp_t": "2026-12-18 17:00",
   "dir": "CALL",
   "preco_sinal": 1.4418799877166748,
+  "entrada": 1.4413000345230103,
+  "resultado": "GANHOU",
+  "enviado": false
+ },
+ {
+  "par": "EURUSD=X",
+  "vela": "2026-12-18 17:00",
+  "entrada_t": "2026-12-18 17:05",
+  "exp_t": "2026-12-18 17:10",
+  "dir": "PUT",
+  "preco_sinal": 1.0695186853408813,
   "entrada": null,
   "resultado": null,
   "enviado": false
