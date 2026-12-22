@@ -65207,8 +65207,8 @@
   "exp_t": "2026-12-22 21:15",
   "dir": "CALL",
   "preco_sinal": 1.4342000484466553,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 1.434399962425232,
+  "resultado": "INCERTO",
   "enviado": false
  }
 ]
