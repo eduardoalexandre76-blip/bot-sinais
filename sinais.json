@@ -63777,8 +63777,8 @@
   "exp_t": "2026-12-22 00:50",
   "dir": "CALL",
   "preco_sinal": 1.0699764490127563,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 1.0700910091400146,
+  "resultado": "INCERTO",
   "enviado": false
  }
 ]
