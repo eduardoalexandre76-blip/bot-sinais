@@ -65273,8 +65273,8 @@
   "exp_t": "2026-12-22 22:40",
   "dir": "CALL",
   "preco_sinal": 1.278788685798645,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 1.2789523601531982,
+  "resultado": "GANHOU",
   "enviado": false
  }
 ]
