@@ -64657,6 +64657,28 @@
   "exp_t": "2026-12-22 11:40",
   "dir": "PUT",
   "preco_sinal": 161.6300048828125,
+  "entrada": 161.63999938964844,
+  "resultado": "INCERTO",
+  "enviado": false
+ },
+ {
+  "par": "USDJPY=X",
+  "vela": "2026-12-22 11:40",
+  "entrada_t": "2026-12-22 11:45",
+  "exp_t": "2026-12-22 11:50",
+  "dir": "PUT",
+  "preco_sinal": 161.63699340820312,
+  "entrada": null,
+  "resultado": null,
+  "enviado": false
+ },
+ {
+  "par": "AUDUSD=X",
+  "vela": "2026-12-22 11:40",
+  "entrada_t": "2026-12-22 11:45",
+  "exp_t": "2026-12-22 11:50",
+  "dir": "PUT",
+  "preco_sinal": 0.6506181359291077,
   "entrada": null,
   "resultado": null,
   "enviado": false
