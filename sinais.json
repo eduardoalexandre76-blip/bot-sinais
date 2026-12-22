@@ -65163,8 +65163,8 @@
   "exp_t": "2026-12-22 20:10",
   "dir": "PUT",
   "preco_sinal": 1.070778489112854,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 1.0705492496490479,
+  "resultado": "INCERTO",
   "enviado": false
  }
 ]
