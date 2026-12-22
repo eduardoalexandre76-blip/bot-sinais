@@ -64894,11 +64894,11 @@
  },
  {
   "par": "USDCAD=X",
-  "vela": "2026-12-22 15:50",
-  "entrada_t": "2026-12-22 15:55",
-  "exp_t": "2026-12-22 16:00",
+  "vela": "2026-12-22 15:55",
+  "entrada_t": "2026-12-22 16:00",
+  "exp_t": "2026-12-22 16:05",
   "dir": "PUT",
-  "preco_sinal": 1.4342600107192993,
+  "preco_sinal": 1.434499979019165,
   "entrada": null,
   "resultado": null,
   "enviado": false
