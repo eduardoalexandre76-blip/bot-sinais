@@ -66472,8 +66472,8 @@
   "exp_t": "2026-12-23 15:10",
   "dir": "CALL",
   "preco_sinal": 1.0666667222976685,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 1.066894292831421,
+  "resultado": "GANHOU",
   "enviado": false
  },
  {
@@ -66483,8 +66483,8 @@
   "exp_t": "2026-12-23 15:10",
   "dir": "PUT",
   "preco_sinal": 161.91700744628906,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 161.89599609375,
+  "resultado": "INCERTO",
   "enviado": false
  },
  {
@@ -66494,8 +66494,8 @@
   "exp_t": "2026-12-23 15:10",
   "dir": "PUT",
   "preco_sinal": 1.4400700330734253,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 1.4400899410247803,
+  "resultado": "GANHOU",
   "enviado": false
  },
  {
@@ -66505,8 +66505,8 @@
   "exp_t": "2026-12-23 15:15",
   "dir": "PUT",
   "preco_sinal": 1.4400899410247803,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 1.439869999885559,
+  "resultado": "PERDEU",
   "enviado": false
  }
 ]
