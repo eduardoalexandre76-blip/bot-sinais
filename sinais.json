@@ -66750,5 +66750,16 @@
   "entrada": 1.4359300136566162,
   "resultado": "INCERTO",
   "enviado": false
+ },
+ {
+  "par": "EURUSD=X",
+  "vela": "2026-12-23 19:30",
+  "entrada_t": "2026-12-23 19:35",
+  "exp_t": "2026-12-23 19:40",
+  "dir": "CALL",
+  "preco_sinal": 1.0675777196884155,
+  "entrada": null,
+  "resultado": null,
+  "enviado": false
  }
 ]
