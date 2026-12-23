@@ -66739,5 +66739,16 @@
   "entrada": 0.6503641605377197,
   "resultado": "INCERTO",
   "enviado": false
+ },
+ {
+  "par": "USDCAD=X",
+  "vela": "2026-12-23 18:40",
+  "entrada_t": "2026-12-23 18:45",
+  "exp_t": "2026-12-23 18:50",
+  "dir": "CALL",
+  "preco_sinal": 1.4354000091552734,
+  "entrada": null,
+  "resultado": null,
+  "enviado": false
  }
 ]
