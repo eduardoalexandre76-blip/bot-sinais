@@ -66439,8 +66439,8 @@
   "exp_t": "2026-12-23 15:00",
   "dir": "CALL",
   "preco_sinal": 1.2737069129943848,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 1.2733663320541382,
+  "resultado": "GANHOU",
   "enviado": false
  },
  {
@@ -66450,8 +66450,8 @@
   "exp_t": "2026-12-23 15:00",
   "dir": "PUT",
   "preco_sinal": 161.89599609375,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 161.8990020751953,
+  "resultado": "PERDEU",
   "enviado": false
  },
  {
@@ -66461,6 +66461,72 @@
   "exp_t": "2026-12-23 15:00",
   "dir": "PUT",
   "preco_sinal": 1.4395999908447266,
+  "entrada": 1.440369963645935,
+  "resultado": "GANHOU",
+  "enviado": false
+ },
+ {
+  "par": "GBPUSD=X",
+  "vela": "2026-12-23 14:55",
+  "entrada_t": "2026-12-23 15:00",
+  "exp_t": "2026-12-23 15:05",
+  "dir": "CALL",
+  "preco_sinal": 1.2733663320541382,
+  "entrada": null,
+  "resultado": null,
+  "enviado": false
+ },
+ {
+  "par": "USDJPY=X",
+  "vela": "2026-12-23 14:55",
+  "entrada_t": "2026-12-23 15:00",
+  "exp_t": "2026-12-23 15:05",
+  "dir": "PUT",
+  "preco_sinal": 161.8990020751953,
+  "entrada": null,
+  "resultado": null,
+  "enviado": false
+ },
+ {
+  "par": "USDCAD=X",
+  "vela": "2026-12-23 14:55",
+  "entrada_t": "2026-12-23 15:00",
+  "exp_t": "2026-12-23 15:05",
+  "dir": "PUT",
+  "preco_sinal": 1.440369963645935,
+  "entrada": null,
+  "resultado": null,
+  "enviado": false
+ },
+ {
+  "par": "EURUSD=X",
+  "vela": "2026-12-23 15:00",
+  "entrada_t": "2026-12-23 15:05",
+  "exp_t": "2026-12-23 15:10",
+  "dir": "CALL",
+  "preco_sinal": 1.0666667222976685,
+  "entrada": null,
+  "resultado": null,
+  "enviado": false
+ },
+ {
+  "par": "USDJPY=X",
+  "vela": "2026-12-23 15:00",
+  "entrada_t": "2026-12-23 15:05",
+  "exp_t": "2026-12-23 15:10",
+  "dir": "PUT",
+  "preco_sinal": 161.91700744628906,
+  "entrada": null,
+  "resultado": null,
+  "enviado": false
+ },
+ {
+  "par": "USDCAD=X",
+  "vela": "2026-12-23 15:00",
+  "entrada_t": "2026-12-23 15:05",
+  "exp_t": "2026-12-23 15:10",
+  "dir": "PUT",
+  "preco_sinal": 1.4400700330734253,
   "entrada": null,
   "resultado": null,
   "enviado": false
