@@ -68210,8 +68210,8 @@
   "exp_t": "2026-12-24 17:10",
   "dir": "CALL",
   "preco_sinal": 161.82000732421875,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 161.8820037841797,
+  "resultado": "INCERTO",
   "enviado": false
  }
 ]
