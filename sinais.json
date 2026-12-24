@@ -67330,8 +67330,8 @@
   "exp_t": "2026-12-24 06:20",
   "dir": "CALL",
   "preco_sinal": 1.434980034828186,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 1.4351199865341187,
+  "resultado": "GANHOU",
   "enviado": false
  }
 ]
