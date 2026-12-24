@@ -68420,7 +68420,7 @@
   "dir": "CALL",
   "preco_sinal": 1.4337999820709229,
   "entrada": null,
-  "resultado": null,
+  "resultado": "SEM_DADOS",
   "enviado": false
  },
  {
@@ -68441,8 +68441,8 @@
   "exp_t": "2026-12-24 22:30",
   "dir": "PUT",
   "preco_sinal": 1.2798033952713013,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 1.2798033952713013,
+  "resultado": "INCERTO",
   "enviado": false
  }
 ]
