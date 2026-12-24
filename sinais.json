@@ -67715,8 +67715,8 @@
   "exp_t": "2026-12-24 12:20",
   "dir": "PUT",
   "preco_sinal": 1.4367200136184692,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 1.4362800121307373,
+  "resultado": "GANHOU",
   "enviado": false
  }
 ]
