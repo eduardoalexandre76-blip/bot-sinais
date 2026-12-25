@@ -68774,5 +68774,16 @@
   "entrada": 161.86300659179688,
   "resultado": "PERDEU",
   "enviado": false
+ },
+ {
+  "par": "AUDUSD=X",
+  "vela": "2026-12-25 07:10",
+  "entrada_t": "2026-12-25 07:15",
+  "exp_t": "2026-12-25 07:20",
+  "dir": "PUT",
+  "preco_sinal": 0.6519755125045776,
+  "entrada": null,
+  "resultado": null,
+  "enviado": false
  }
 ]
