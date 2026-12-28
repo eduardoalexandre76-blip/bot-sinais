@@ -70270,5 +70270,16 @@
   "entrada": 0.6514658331871033,
   "resultado": "INCERTO",
   "enviado": false
+ },
+ {
+  "par": "USDJPY=X",
+  "vela": "2026-12-28 21:50",
+  "entrada_t": "2026-12-28 21:55",
+  "exp_t": "2026-12-28 22:00",
+  "dir": "PUT",
+  "preco_sinal": 162.75900268554688,
+  "entrada": null,
+  "resultado": null,
+  "enviado": false
  }
 ]
