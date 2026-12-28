@@ -70113,8 +70113,8 @@
   "exp_t": "2026-12-28 19:30",
   "dir": "PUT",
   "preco_sinal": 1.0675777196884155,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 1.067463755607605,
+  "resultado": "INCERTO",
   "enviado": false
  },
  {
@@ -70124,8 +70124,8 @@
   "exp_t": "2026-12-28 19:30",
   "dir": "PUT",
   "preco_sinal": 1.2774165868759155,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 1.2773349285125732,
+  "resultado": "GANHOU",
   "enviado": false
  },
  {
@@ -70135,8 +70135,8 @@
   "exp_t": "2026-12-28 19:30",
   "dir": "CALL",
   "preco_sinal": 162.56399536132812,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 162.61000061035156,
+  "resultado": "GANHOU",
   "enviado": false
  },
  {
@@ -70146,8 +70146,8 @@
   "exp_t": "2026-12-28 19:30",
   "dir": "PUT",
   "preco_sinal": 0.651296079158783,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 0.651338517665863,
+  "resultado": "INCERTO",
   "enviado": false
  },
  {
@@ -70157,6 +70157,50 @@
   "exp_t": "2026-12-28 19:30",
   "dir": "CALL",
   "preco_sinal": 1.4354000091552734,
+  "entrada": 1.4354599714279175,
+  "resultado": "PERDEU",
+  "enviado": false
+ },
+ {
+  "par": "EURUSD=X",
+  "vela": "2026-12-28 19:30",
+  "entrada_t": "2026-12-28 19:35",
+  "exp_t": "2026-12-28 19:40",
+  "dir": "PUT",
+  "preco_sinal": 1.067463755607605,
+  "entrada": null,
+  "resultado": null,
+  "enviado": false
+ },
+ {
+  "par": "GBPUSD=X",
+  "vela": "2026-12-28 19:30",
+  "entrada_t": "2026-12-28 19:35",
+  "exp_t": "2026-12-28 19:40",
+  "dir": "PUT",
+  "preco_sinal": 1.2772208452224731,
+  "entrada": null,
+  "resultado": null,
+  "enviado": false
+ },
+ {
+  "par": "AUDUSD=X",
+  "vela": "2026-12-28 19:30",
+  "entrada_t": "2026-12-28 19:35",
+  "exp_t": "2026-12-28 19:40",
+  "dir": "PUT",
+  "preco_sinal": 0.651296079158783,
+  "entrada": null,
+  "resultado": null,
+  "enviado": false
+ },
+ {
+  "par": "USDCAD=X",
+  "vela": "2026-12-28 19:30",
+  "entrada_t": "2026-12-28 19:35",
+  "exp_t": "2026-12-28 19:40",
+  "dir": "CALL",
+  "preco_sinal": 1.4352999925613403,
   "entrada": null,
   "resultado": null,
   "enviado": false
