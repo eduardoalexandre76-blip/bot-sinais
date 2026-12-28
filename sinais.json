@@ -69552,8 +69552,8 @@
   "exp_t": "2026-12-28 10:30",
   "dir": "PUT",
   "preco_sinal": 1.2771228551864624,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 1.2776286602020264,
+  "resultado": "GANHOU",
   "enviado": false
  },
  {
@@ -69563,6 +69563,17 @@
   "exp_t": "2026-12-28 10:30",
   "dir": "PUT",
   "preco_sinal": 0.649772584438324,
+  "entrada": 0.649814784526825,
+  "resultado": "GANHOU",
+  "enviado": false
+ },
+ {
+  "par": "GBPUSD=X",
+  "vela": "2026-12-28 10:30",
+  "entrada_t": "2026-12-28 10:35",
+  "exp_t": "2026-12-28 10:40",
+  "dir": "PUT",
+  "preco_sinal": 1.2774165868759155,
   "entrada": null,
   "resultado": null,
   "enviado": false
