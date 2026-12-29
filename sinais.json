@@ -70776,5 +70776,16 @@
   "entrada": 1.4356000423431396,
   "resultado": "GANHOU",
   "enviado": false
+ },
+ {
+  "par": "EURUSD=X",
+  "vela": "2026-12-29 05:20",
+  "entrada_t": "2026-12-29 05:25",
+  "exp_t": "2026-12-29 05:30",
+  "dir": "CALL",
+  "preco_sinal": 1.0667804479599,
+  "entrada": null,
+  "resultado": null,
+  "enviado": false
  }
 ]
