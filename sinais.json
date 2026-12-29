@@ -71350,12 +71350,12 @@
   "enviado": false
  },
  {
-  "par": "EURUSD=X",
-  "vela": "2026-12-29 13:00",
-  "entrada_t": "2026-12-29 13:05",
-  "exp_t": "2026-12-29 13:10",
+  "par": "AUDUSD=X",
+  "vela": "2026-12-29 13:05",
+  "entrada_t": "2026-12-29 13:10",
+  "exp_t": "2026-12-29 13:15",
   "dir": "CALL",
-  "preco_sinal": 1.0665528774261475,
+  "preco_sinal": 0.6510840654373169,
   "entrada": null,
   "resultado": null,
   "enviado": false
