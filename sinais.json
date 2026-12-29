@@ -71917,8 +71917,8 @@
   "exp_t": "2026-12-29 20:00",
   "dir": "CALL",
   "preco_sinal": 1.062699317932129,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 1.062699317932129,
+  "resultado": "INCERTO",
   "enviado": false
  }
 ]
