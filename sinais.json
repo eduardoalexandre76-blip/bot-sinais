@@ -70740,8 +70740,8 @@
   "exp_t": "2026-12-29 04:30",
   "dir": "CALL",
   "preco_sinal": 162.656005859375,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 162.6739959716797,
+  "resultado": "INCERTO",
   "enviado": false
  }
 ]
