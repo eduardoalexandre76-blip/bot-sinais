@@ -72368,8 +72368,8 @@
   "exp_t": "2026-12-30 06:30",
   "dir": "CALL",
   "preco_sinal": 0.6492241621017456,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 0.64939284324646,
+  "resultado": "INCERTO",
   "enviado": false
  }
 ]
