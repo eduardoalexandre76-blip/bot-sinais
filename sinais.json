@@ -72621,8 +72621,8 @@
   "exp_t": "2026-12-30 10:20",
   "dir": "CALL",
   "preco_sinal": 1.2704542875289917,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 1.2713264226913452,
+  "resultado": "INCERTO",
   "enviado": false
  },
  {
@@ -72632,8 +72632,8 @@
   "exp_t": "2026-12-30 10:20",
   "dir": "CALL",
   "preco_sinal": 0.6480881571769714,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 0.6480461359024048,
+  "resultado": "INCERTO",
   "enviado": false
  }
 ]
