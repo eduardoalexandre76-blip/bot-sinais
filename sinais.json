@@ -72830,6 +72830,28 @@
   "exp_t": "2026-12-30 15:30",
   "dir": "CALL",
   "preco_sinal": 1.4408400058746338,
+  "entrada": 1.440500020980835,
+  "resultado": "GANHOU",
+  "enviado": false
+ },
+ {
+  "par": "GBPUSD=X",
+  "vela": "2026-12-30 15:30",
+  "entrada_t": "2026-12-30 15:35",
+  "exp_t": "2026-12-30 15:40",
+  "dir": "PUT",
+  "preco_sinal": 1.2724426984786987,
+  "entrada": null,
+  "resultado": null,
+  "enviado": false
+ },
+ {
+  "par": "USDCAD=X",
+  "vela": "2026-12-30 15:30",
+  "entrada_t": "2026-12-30 15:35",
+  "exp_t": "2026-12-30 15:40",
+  "dir": "CALL",
+  "preco_sinal": 1.4406499862670898,
   "entrada": null,
   "resultado": null,
   "enviado": false
