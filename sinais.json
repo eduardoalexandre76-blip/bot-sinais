@@ -72643,8 +72643,8 @@
   "exp_t": "2026-12-30 11:50",
   "dir": "CALL",
   "preco_sinal": 1.060895323753357,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 1.0610079765319824,
+  "resultado": "INCERTO",
   "enviado": false
  }
 ]
