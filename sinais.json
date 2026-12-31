@@ -73336,8 +73336,8 @@
   "exp_t": "2026-12-31 02:10",
   "dir": "CALL",
   "preco_sinal": 1.0596587657928467,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 1.0595465898513794,
+  "resultado": "PERDEU",
   "enviado": false
  },
  {
@@ -73347,6 +73347,28 @@
   "exp_t": "2026-12-31 02:10",
   "dir": "CALL",
   "preco_sinal": 1.2691805362701416,
+  "entrada": 1.2692770957946777,
+  "resultado": "PERDEU",
+  "enviado": false
+ },
+ {
+  "par": "EURUSD=X",
+  "vela": "2026-12-31 02:10",
+  "entrada_t": "2026-12-31 02:15",
+  "exp_t": "2026-12-31 02:20",
+  "dir": "CALL",
+  "preco_sinal": 1.0593219995498657,
+  "entrada": null,
+  "resultado": null,
+  "enviado": false
+ },
+ {
+  "par": "GBPUSD=X",
+  "vela": "2026-12-31 02:10",
+  "entrada_t": "2026-12-31 02:15",
+  "exp_t": "2026-12-31 02:20",
+  "dir": "CALL",
+  "preco_sinal": 1.2691482305526733,
   "entrada": null,
   "resultado": null,
   "enviado": false
