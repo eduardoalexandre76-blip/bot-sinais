@@ -74810,6 +74810,17 @@
   "exp_t": "2026-12-31 22:20",
   "dir": "PUT",
   "preco_sinal": 1.2678449153900146,
+  "entrada": 1.2677162885665894,
+  "resultado": "INCERTO",
+  "enviado": false
+ },
+ {
+  "par": "GBPUSD=X",
+  "vela": "2026-12-31 22:20",
+  "entrada_t": "2026-12-31 22:25",
+  "exp_t": "2026-12-31 22:30",
+  "dir": "PUT",
+  "preco_sinal": 1.2677162885665894,
   "entrada": null,
   "resultado": null,
   "enviado": false
