@@ -73380,8 +73380,8 @@
   "exp_t": "2026-12-31 02:30",
   "dir": "CALL",
   "preco_sinal": 1.0590976476669312,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 1.0590976476669312,
+  "resultado": "GANHOU",
   "enviado": false
  },
  {
@@ -73391,8 +73391,8 @@
   "exp_t": "2026-12-31 02:30",
   "dir": "CALL",
   "preco_sinal": 1.2689067125320435,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 1.2688584327697754,
+  "resultado": "GANHOU",
   "enviado": false
  }
 ]
