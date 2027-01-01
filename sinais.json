@@ -74832,8 +74832,8 @@
   "exp_t": "2027-01-01 03:20",
   "dir": "PUT",
   "preco_sinal": 1.0551862716674805,
-  "entrada": null,
-  "resultado": null,
+  "entrada": 1.0551862716674805,
+  "resultado": "INCERTO",
   "enviado": false
  },
  {
@@ -74843,6 +74843,72 @@
   "exp_t": "2027-01-01 03:20",
   "dir": "CALL",
   "preco_sinal": 0.6472492218017578,
+  "entrada": 0.6472492218017578,
+  "resultado": "INCERTO",
+  "enviado": false
+ },
+ {
+  "par": "EURUSD=X",
+  "vela": "2027-01-01 03:15",
+  "entrada_t": "2027-01-01 03:20",
+  "exp_t": "2027-01-01 03:25",
+  "dir": "PUT",
+  "preco_sinal": 1.0551862716674805,
+  "entrada": null,
+  "resultado": null,
+  "enviado": false
+ },
+ {
+  "par": "AUDUSD=X",
+  "vela": "2027-01-01 03:15",
+  "entrada_t": "2027-01-01 03:20",
+  "exp_t": "2027-01-01 03:25",
+  "dir": "CALL",
+  "preco_sinal": 0.6472492218017578,
+  "entrada": null,
+  "resultado": null,
+  "enviado": false
+ },
+ {
+  "par": "EURUSD=X",
+  "vela": "2027-01-01 03:20",
+  "entrada_t": "2027-01-01 03:25",
+  "exp_t": "2027-01-01 03:30",
+  "dir": "PUT",
+  "preco_sinal": 1.0551862716674805,
+  "entrada": null,
+  "resultado": null,
+  "enviado": false
+ },
+ {
+  "par": "USDJPY=X",
+  "vela": "2027-01-01 03:20",
+  "entrada_t": "2027-01-01 03:25",
+  "exp_t": "2027-01-01 03:30",
+  "dir": "CALL",
+  "preco_sinal": 162.86399841308594,
+  "entrada": null,
+  "resultado": null,
+  "enviado": false
+ },
+ {
+  "par": "AUDUSD=X",
+  "vela": "2027-01-01 03:20",
+  "entrada_t": "2027-01-01 03:25",
+  "exp_t": "2027-01-01 03:30",
+  "dir": "CALL",
+  "preco_sinal": 0.6472492218017578,
+  "entrada": null,
+  "resultado": null,
+  "enviado": false
+ },
+ {
+  "par": "USDCAD=X",
+  "vela": "2027-01-01 03:20",
+  "entrada_t": "2027-01-01 03:25",
+  "exp_t": "2027-01-01 03:30",
+  "dir": "PUT",
+  "preco_sinal": 1.4466300010681152,
   "entrada": null,
   "resultado": null,
   "enviado": false
