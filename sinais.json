@@ -74824,5 +74824,27 @@
   "entrada": null,
   "resultado": "SEM_DADOS",
   "enviado": false
+ },
+ {
+  "par": "EURUSD=X",
+  "vela": "2027-01-01 03:10",
+  "entrada_t": "2027-01-01 03:15",
+  "exp_t": "2027-01-01 03:20",
+  "dir": "PUT",
+  "preco_sinal": 1.0551862716674805,
+  "entrada": null,
+  "resultado": null,
+  "enviado": false
+ },
+ {
+  "par": "AUDUSD=X",
+  "vela": "2027-01-01 03:10",
+  "entrada_t": "2027-01-01 03:15",
+  "exp_t": "2027-01-01 03:20",
+  "dir": "CALL",
+  "preco_sinal": 0.6472492218017578,
+  "entrada": null,
+  "resultado": null,
+  "enviado": false
  }
 ]
